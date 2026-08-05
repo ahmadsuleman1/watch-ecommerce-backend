@@ -1,0 +1,7 @@
+$kind: http-request
+url: "{{baseUrl}}/wishlist"
+method: GET
+headers:
+  Authorization: Bearer {{token}}
+examples: .resources/Get Wishlist.resources/examples
+order: 1000

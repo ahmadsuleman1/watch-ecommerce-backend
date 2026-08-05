@@ -1,0 +1,15 @@
+$kind: http-request
+url: "{{baseUrl}}/admin/catalog/products/:id"
+method: PUT
+headers:
+  Authorization: Bearer {{adminToken}}
+  Content-Type: application/json
+pathVariables:
+  id: ""
+body:
+  type: json
+  content: |-
+    {
+      "name": "Submariner Date 41mm Updated"
+    }
+order: 4000

@@ -1,0 +1,15 @@
+$kind: http-request
+url: "{{baseUrl}}/admin/pixels/:id"
+method: PUT
+headers:
+  Authorization: Bearer {{adminToken}}
+  Content-Type: application/json
+pathVariables:
+  id: ""
+body:
+  type: json
+  content: |-
+    {
+      "pixelId": "0987654321"
+    }
+order: 3000

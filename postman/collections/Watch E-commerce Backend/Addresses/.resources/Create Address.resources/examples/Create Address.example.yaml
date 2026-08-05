@@ -1,0 +1,61 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/addresses"
+  method: POST
+  headers:
+    Authorization: Bearer {{token}}
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "fullName": "Ali Raza",
+        "phone": "03001234567",
+        "street": "House 12, Street 5, DHA Phase 6",
+        "city": "Lahore",
+        "country": "Pakistan",
+        "isDefault": true
+      }
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    access-control-allow-origin: "*"
+    cross-origin-opener-policy: same-origin
+    cross-origin-resource-policy: same-origin
+    origin-agent-cluster: ?1
+    referrer-policy: no-referrer
+    strict-transport-security: max-age=31536000; includeSubDomains
+    x-content-type-options: nosniff
+    x-dns-prefetch-control: off
+    x-download-options: noopen
+    x-frame-options: SAMEORIGIN
+    x-permitted-cross-domain-policies: none
+    x-xss-protection: "0"
+    ratelimit-policy: 100;w=900
+    ratelimit-limit: "100"
+    ratelimit-remaining: "92"
+    ratelimit-reset: "571"
+    content-type: application/json; charset=utf-8
+    content-length: "171"
+    etag: W/"ab-wTBC4sF/DjPggixT7SXSeBDgwO4"
+    date: Tue, 04 Aug 2026 10:27:47 GMT
+    connection: keep-alive
+    keep-alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "success": true,
+        "data": {
+          "id": 1,
+          "userId": 1,
+          "label": null,
+          "street": "House 12, Street 5, DHA Phase 6",
+          "city": "Lahore",
+          "country": "Pakistan",
+          "postalCode": null,
+          "isDefault": true
+        }
+      }
+order: 1785839271959

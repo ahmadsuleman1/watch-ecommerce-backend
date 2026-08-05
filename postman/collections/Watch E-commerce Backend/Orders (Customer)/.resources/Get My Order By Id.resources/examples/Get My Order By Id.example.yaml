@@ -1,0 +1,88 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/orders/:id"
+  method: GET
+  headers:
+    Authorization: Bearer {{token}}
+  pathVariables:
+    id: "1"
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    access-control-allow-origin: "*"
+    cross-origin-opener-policy: same-origin
+    cross-origin-resource-policy: same-origin
+    origin-agent-cluster: ?1
+    referrer-policy: no-referrer
+    strict-transport-security: max-age=31536000; includeSubDomains
+    x-content-type-options: nosniff
+    x-dns-prefetch-control: off
+    x-download-options: noopen
+    x-frame-options: SAMEORIGIN
+    x-permitted-cross-domain-policies: none
+    x-xss-protection: "0"
+    ratelimit-policy: 100;w=900
+    ratelimit-limit: "100"
+    ratelimit-remaining: "87"
+    ratelimit-reset: "423"
+    content-type: application/json; charset=utf-8
+    content-length: "989"
+    etag: W/"3dd-AxDGE+zqSM9PxSSEp6esQIE6bS0"
+    date: Tue, 04 Aug 2026 10:30:15 GMT
+    connection: keep-alive
+    keep-alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "success": true,
+        "data": {
+          "id": 1,
+          "userId": 1,
+          "orderNumber": "ORD-20260804-BRXVJ",
+          "status": "pending",
+          "totalAmount": "1000.00",
+          "shippingAddressId": 1,
+          "shippingFullName": "Ali Raza",
+          "shippingPhone": "03001234567",
+          "shippingStreet": "House 12, Street 5, DHA Phase 6",
+          "shippingCity": "Lahore",
+          "shippingCountry": "Pakistan",
+          "shippingPostalCode": null,
+          "createdAt": "2026-08-04T10:29:28.468Z",
+          "items": [
+            {
+              "id": 1,
+              "orderId": 1,
+              "variantId": 1,
+              "quantity": 1,
+              "unitPrice": 1000,
+              "subtotal": 1000,
+              "variant": {
+                "id": 1,
+                "productId": 1,
+                "sku": "SUB-41-BLK",
+                "referenceNumber": "126610LN",
+                "price": 1000,
+                "currency": "PKR",
+                "stockQuantity": 4,
+                "lowStockThreshold": 5,
+                "caseSize": "41mm",
+                "caseMaterial": null,
+                "dialColor": "white",
+                "imageUrls": [
+                  "https://i.ibb.co/Y4JPmCzF/Ultra-7-in-1-Straps-Smart-Watch-with-All-features-Wireless-Charging-2.jpg"
+                ],
+                "primaryImageUrl": "https://i.ibb.co/Y4JPmCzF/Ultra-7-in-1-Straps-Smart-Watch-with-All-features-Wireless-Charging-2.jpg",
+                "isActive": true,
+                "movementSpecs": {},
+                "caseSpecs": {},
+                "strapSpecs": {},
+                "dialSpecs": {}
+              }
+            }
+          ]
+        }
+      }
+order: 1785839417850

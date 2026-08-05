@@ -1,0 +1,7 @@
+$kind: http-request
+url: "{{baseUrl}}/auth/me"
+method: GET
+headers:
+  Authorization: Bearer {{token}}
+examples: .resources/Get My Profile.resources/examples
+order: 5000

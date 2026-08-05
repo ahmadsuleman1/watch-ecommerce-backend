@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{baseUrl}}/admin/catalog/specifications/:variantId"
+method: GET
+headers:
+  Authorization: Bearer {{adminToken}}
+pathVariables:
+  variantId: ""
+order: 2000

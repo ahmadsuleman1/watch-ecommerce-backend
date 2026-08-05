@@ -1,0 +1,15 @@
+$kind: http-request
+url: "{{baseUrl}}/admin/cron"
+method: POST
+headers:
+  Authorization: Bearer {{adminToken}}
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "name": "abandoned-cart-reminder",
+      "schedule": "0 */6 * * *",
+      "isActive": true
+    }
+order: 1000

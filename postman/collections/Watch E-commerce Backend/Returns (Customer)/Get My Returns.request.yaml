@@ -1,0 +1,7 @@
+$kind: http-request
+url: "{{baseUrl}}/returns"
+method: GET
+headers:
+  Authorization: Bearer {{token}}
+examples: .resources/Get My Returns.resources/examples
+order: 2000

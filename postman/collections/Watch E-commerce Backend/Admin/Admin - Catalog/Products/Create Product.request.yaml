@@ -1,0 +1,15 @@
+$kind: http-request
+url: "{{baseUrl}}/admin/catalog/products"
+method: POST
+headers:
+  Authorization: Bearer {{adminToken}}
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "name": "Submariner Date 41mm",
+      "collectionId": "collection-uuid-here",
+      "description": "Iconic diver's watch"
+    }
+order: 1000

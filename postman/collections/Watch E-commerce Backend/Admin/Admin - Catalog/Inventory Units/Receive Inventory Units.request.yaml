@@ -1,0 +1,17 @@
+$kind: http-request
+url: "{{baseUrl}}/admin/catalog/inventory-units"
+method: POST
+headers:
+  Authorization: Bearer {{adminToken}}
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "variantId": "variant-uuid-here",
+      "serialNumbers": [
+        "SN-0001",
+        "SN-0002"
+      ]
+    }
+order: 1000

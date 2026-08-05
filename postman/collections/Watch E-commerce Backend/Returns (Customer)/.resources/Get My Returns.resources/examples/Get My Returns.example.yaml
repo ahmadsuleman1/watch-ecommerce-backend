@@ -1,0 +1,40 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/returns"
+  method: GET
+  headers:
+    Authorization: Bearer {{token}}
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    access-control-allow-origin: "*"
+    cross-origin-opener-policy: same-origin
+    cross-origin-resource-policy: same-origin
+    origin-agent-cluster: ?1
+    referrer-policy: no-referrer
+    strict-transport-security: max-age=31536000; includeSubDomains
+    x-content-type-options: nosniff
+    x-dns-prefetch-control: off
+    x-download-options: noopen
+    x-frame-options: SAMEORIGIN
+    x-permitted-cross-domain-policies: none
+    x-xss-protection: "0"
+    ratelimit-policy: 100;w=900
+    ratelimit-limit: "100"
+    ratelimit-remaining: "84"
+    ratelimit-reset: "262"
+    content-type: application/json; charset=utf-8
+    content-length: "26"
+    etag: W/"1a-s3B6blipWxCo2IriQlJeaz0uh7I"
+    date: Tue, 04 Aug 2026 10:32:56 GMT
+    connection: keep-alive
+    keep-alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "success": true,
+        "data": []
+      }
+order: 1785839580827

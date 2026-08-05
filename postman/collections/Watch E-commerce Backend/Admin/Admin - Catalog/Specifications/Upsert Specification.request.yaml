@@ -1,0 +1,17 @@
+$kind: http-request
+url: "{{baseUrl}}/admin/catalog/specifications"
+method: POST
+headers:
+  Authorization: Bearer {{adminToken}}
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "variantId": "variant-uuid-here",
+      "movement": "Automatic",
+      "caseDiameter": "41mm",
+      "waterResistance": "300m",
+      "powerReserve": "70 hours"
+    }
+order: 1000

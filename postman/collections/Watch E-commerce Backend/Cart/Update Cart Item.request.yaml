@@ -1,0 +1,16 @@
+$kind: http-request
+url: "{{baseUrl}}/cart/items/:itemId"
+method: PUT
+headers:
+  Authorization: Bearer {{token}}
+  Content-Type: application/json
+pathVariables:
+  itemId: ""
+body:
+  type: json
+  content: |-
+    {
+      "quantity": 2
+    }
+examples: .resources/Update Cart Item.resources/examples
+order: 3000

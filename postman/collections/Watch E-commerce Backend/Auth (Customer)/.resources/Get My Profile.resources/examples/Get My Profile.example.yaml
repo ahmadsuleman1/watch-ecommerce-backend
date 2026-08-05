@@ -1,0 +1,52 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/auth/me"
+  method: GET
+  headers:
+    Authorization: Bearer {{token}}
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    access-control-allow-origin: "*"
+    cross-origin-opener-policy: same-origin
+    cross-origin-resource-policy: same-origin
+    origin-agent-cluster: ?1
+    referrer-policy: no-referrer
+    strict-transport-security: max-age=31536000; includeSubDomains
+    x-content-type-options: nosniff
+    x-dns-prefetch-control: off
+    x-download-options: noopen
+    x-frame-options: SAMEORIGIN
+    x-permitted-cross-domain-policies: none
+    x-xss-protection: "0"
+    ratelimit-policy: 100;w=900
+    ratelimit-limit: "100"
+    ratelimit-remaining: "90"
+    ratelimit-reset: "546"
+    content-type: application/json; charset=utf-8
+    content-length: "262"
+    etag: W/"106-fnQHrkwEWhw4b7k6tp8YhamclZc"
+    date: Tue, 04 Aug 2026 06:16:05 GMT
+    connection: keep-alive
+    keep-alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "success": true,
+        "data": {
+          "id": 1,
+          "firstName": "Ali",
+          "lastName": "Raza",
+          "email": "ali@example.com",
+          "phone": "03001234567",
+          "dateOfBirth": null,
+          "country": null,
+          "createdAt": "2026-08-04T03:53:05.679Z",
+          "newsletterOptedIn": false,
+          "marketingOptIn": false,
+          "cookiesAccepted": false
+        }
+      }
+order: 1785824168325

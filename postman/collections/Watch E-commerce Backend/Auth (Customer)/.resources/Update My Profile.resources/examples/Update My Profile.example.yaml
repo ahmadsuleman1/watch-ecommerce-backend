@@ -1,0 +1,61 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/auth/me"
+  method: PUT
+  headers:
+    Authorization: Bearer {{token}}
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "fullName": "Ali Raza Updated",
+        "phone": "03001234567"
+      }
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    access-control-allow-origin: "*"
+    cross-origin-opener-policy: same-origin
+    cross-origin-resource-policy: same-origin
+    origin-agent-cluster: ?1
+    referrer-policy: no-referrer
+    strict-transport-security: max-age=31536000; includeSubDomains
+    x-content-type-options: nosniff
+    x-dns-prefetch-control: off
+    x-download-options: noopen
+    x-frame-options: SAMEORIGIN
+    x-permitted-cross-domain-policies: none
+    x-xss-protection: "0"
+    ratelimit-policy: 100;w=900
+    ratelimit-limit: "100"
+    ratelimit-remaining: "89"
+    ratelimit-reset: "521"
+    content-type: application/json; charset=utf-8
+    content-length: "290"
+    etag: W/"122-3GbRuadBOFDnhRbGma8/oaAcG8k"
+    date: Tue, 04 Aug 2026 06:16:29 GMT
+    connection: keep-alive
+    keep-alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "success": true,
+        "message": "Profile updated",
+        "data": {
+          "id": 1,
+          "firstName": "Ali",
+          "lastName": "Raza",
+          "email": "ali@example.com",
+          "phone": "03001234567",
+          "dateOfBirth": null,
+          "country": null,
+          "createdAt": "2026-08-04T03:53:05.679Z",
+          "newsletterOptedIn": false,
+          "marketingOptIn": false,
+          "cookiesAccepted": false
+        }
+      }
+order: 1785824192600

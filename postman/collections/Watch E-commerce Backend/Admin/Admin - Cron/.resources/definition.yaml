@@ -1,0 +1,3 @@
+$kind: collection
+name: Admin > Cron
+order: 4000

@@ -1,0 +1,64 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/products?page=1&limit=12"
+  method: GET
+  queryParams:
+    - key: page
+      value: "1"
+    - key: limit
+      value: "12"
+    - key: brand
+      value: ""
+      disabled: true
+    - key: collection
+      value: ""
+      disabled: true
+    - key: minPrice
+      value: ""
+      disabled: true
+    - key: maxPrice
+      value: ""
+      disabled: true
+    - key: sort
+      value: ""
+      disabled: true
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    access-control-allow-origin: "*"
+    cross-origin-opener-policy: same-origin
+    cross-origin-resource-policy: same-origin
+    origin-agent-cluster: ?1
+    referrer-policy: no-referrer
+    strict-transport-security: max-age=31536000; includeSubDomains
+    x-content-type-options: nosniff
+    x-dns-prefetch-control: off
+    x-download-options: noopen
+    x-frame-options: SAMEORIGIN
+    x-permitted-cross-domain-policies: none
+    x-xss-protection: "0"
+    ratelimit-policy: 100;w=900
+    ratelimit-limit: "100"
+    ratelimit-remaining: "99"
+    ratelimit-reset: "900"
+    content-type: application/json; charset=utf-8
+    content-length: "86"
+    etag: W/"56-TnVhR+Hq8hRmOivLcYRuE9lBg8A"
+    date: Tue, 04 Aug 2026 06:25:41 GMT
+    connection: keep-alive
+    keep-alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "success": true,
+        "data": [],
+        "pagination": {
+          "page": 1,
+          "limit": 12,
+          "total": 0,
+          "totalPages": 0
+        }
+      }
+order: 1785824753905

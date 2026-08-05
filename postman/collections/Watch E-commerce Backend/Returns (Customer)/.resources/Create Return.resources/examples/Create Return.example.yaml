@@ -1,0 +1,49 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/returns"
+  method: POST
+  headers:
+    Authorization: Bearer {{token}}
+    Content-Type: application/json
+  body:
+    type: json
+    content: |
+      {
+        "orderId": 1,
+        "orderItemId": 1,
+        "reason": "Item damaged on arrival"
+      }
+response:
+  statusCode: 400
+  statusText: Bad Request
+  headers:
+    access-control-allow-origin: "*"
+    cross-origin-opener-policy: same-origin
+    cross-origin-resource-policy: same-origin
+    origin-agent-cluster: ?1
+    referrer-policy: no-referrer
+    strict-transport-security: max-age=31536000; includeSubDomains
+    x-content-type-options: nosniff
+    x-dns-prefetch-control: off
+    x-download-options: noopen
+    x-frame-options: SAMEORIGIN
+    x-permitted-cross-domain-policies: none
+    x-xss-protection: "0"
+    ratelimit-policy: 100;w=900
+    ratelimit-limit: "100"
+    ratelimit-remaining: "85"
+    ratelimit-reset: "284"
+    content-type: application/json; charset=utf-8
+    content-length: "67"
+    etag: W/"43-m6BPNz0XWnQwi81Cdg0djwyb9UQ"
+    date: Tue, 04 Aug 2026 10:32:34 GMT
+    connection: keep-alive
+    keep-alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "success": false,
+        "message": "Only delivered orders can be returned"
+      }
+order: 1785839561599

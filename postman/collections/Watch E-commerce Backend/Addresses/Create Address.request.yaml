@@ -1,0 +1,19 @@
+$kind: http-request
+url: "{{baseUrl}}/addresses"
+method: POST
+headers:
+  Authorization: Bearer {{token}}
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "fullName": "Ali Raza",
+      "phone": "03001234567",
+      "addressLine1": "House 12, Street 5",
+      "addressLine2": "DHA Phase 6",
+      "city": "Lahore",
+      "isDefault": true
+    }
+examples: .resources/Create Address.resources/examples
+order: 2000

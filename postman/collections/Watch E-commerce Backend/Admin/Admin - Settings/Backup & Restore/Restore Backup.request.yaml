@@ -1,0 +1,14 @@
+$kind: http-request
+description: super_admin only
+url: "{{baseUrl}}/admin/backup/restore"
+method: POST
+headers:
+  Authorization: Bearer {{adminToken}}
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "backupUrl": "https://example.com/backup.json"
+    }
+order: 2000

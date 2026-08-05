@@ -1,0 +1,9 @@
+$kind: http-request
+url: "{{baseUrl}}/cart/items/:itemId"
+method: DELETE
+headers:
+  Authorization: Bearer {{token}}
+pathVariables:
+  itemId: ""
+examples: .resources/Remove Cart Item.resources/examples
+order: 4000

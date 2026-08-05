@@ -1,0 +1,9 @@
+$kind: http-request
+url: "{{baseUrl}}/orders/:id"
+method: GET
+headers:
+  Authorization: Bearer {{token}}
+pathVariables:
+  id: ""
+examples: .resources/Get My Order By Id.resources/examples
+order: 3000

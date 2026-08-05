@@ -1,0 +1,51 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/auth/me/email"
+  method: PUT
+  headers:
+    Authorization: Bearer {{token}}
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "newEmail": "ahmad0suleman000@gmail.com",
+        "currentPassword": "NewPassword1234"
+      }
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    access-control-allow-origin: "*"
+    cross-origin-opener-policy: same-origin
+    cross-origin-resource-policy: same-origin
+    origin-agent-cluster: ?1
+    referrer-policy: no-referrer
+    strict-transport-security: max-age=31536000; includeSubDomains
+    x-content-type-options: nosniff
+    x-dns-prefetch-control: off
+    x-download-options: noopen
+    x-frame-options: SAMEORIGIN
+    x-permitted-cross-domain-policies: none
+    x-xss-protection: "0"
+    ratelimit-policy: 100;w=900
+    ratelimit-limit: "100"
+    ratelimit-remaining: "86"
+    ratelimit-reset: "257"
+    content-type: application/json; charset=utf-8
+    content-length: "88"
+    etag: W/"58-rWwM9pGMMwvSqvgR6gHOx3KimKw"
+    date: Tue, 04 Aug 2026 06:21:25 GMT
+    connection: keep-alive
+    keep-alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "success": true,
+        "message": "Email updated",
+        "data": {
+          "email": "ahmad0suleman000@gmail.com"
+        }
+      }
+order: 1785824501318

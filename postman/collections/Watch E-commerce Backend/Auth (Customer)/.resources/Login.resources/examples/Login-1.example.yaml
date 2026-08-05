@@ -1,0 +1,60 @@
+$kind: http-example
+name: Login
+request:
+  url: "{{baseUrl}}/auth/login"
+  method: POST
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        
+        "email": "ahmad0suleman000@gmail.com",
+        
+
+        "password": "Password1234"
+      }
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    access-control-allow-origin: "*"
+    cross-origin-opener-policy: same-origin
+    cross-origin-resource-policy: same-origin
+    origin-agent-cluster: ?1
+    referrer-policy: no-referrer
+    strict-transport-security: max-age=31536000; includeSubDomains
+    x-content-type-options: nosniff
+    x-dns-prefetch-control: off
+    x-download-options: noopen
+    x-frame-options: SAMEORIGIN
+    x-permitted-cross-domain-policies: none
+    x-xss-protection: "0"
+    ratelimit-policy: 10;w=900
+    ratelimit-limit: "10"
+    ratelimit-remaining: "6"
+    ratelimit-reset: "180"
+    content-type: application/json; charset=utf-8
+    content-length: "341"
+    etag: W/"155-M8gYuRa4bvGtRW6g2nD8oVyrk78"
+    date: Tue, 04 Aug 2026 12:47:26 GMT
+    connection: keep-alive
+    keep-alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "success": true,
+        "message": "Login successful",
+        "data": {
+          "user": {
+            "id": 1,
+            "firstName": "Ali",
+            "lastName": "Raza",
+            "email": "ahmad0suleman000@gmail.com"
+          },
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiOiJhaG1hZDBzdWxlbWFuMDAwQGdtYWlsLmNvbSIsImlhdCI6MTc4NTg0NzY0NiwiZXhwIjoxNzg1OTM0MDQ2fQ.Z8HaYJmsSqD6Z4s3xKBszS4dhlBp16UXMNGCfczPtaQ"
+        }
+      }
+order: 3208165282077313

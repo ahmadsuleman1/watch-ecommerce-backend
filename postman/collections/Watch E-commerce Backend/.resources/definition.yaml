@@ -1,0 +1,10 @@
+$kind: collection
+name: Watch E-commerce Backend
+description: Postman collection for the luxury watch e-commerce Express.js/Drizzle/PostgreSQL backend. Covers customer-facing and admin APIs.
+variables:
+  - key: baseUrl
+    value: ""
+  - key: adminToken
+    value: ""
+  - key: token
+    secret: true

@@ -1,0 +1,15 @@
+$kind: http-request
+url: "{{baseUrl}}/admin/catalog/collections"
+method: POST
+headers:
+  Authorization: Bearer {{adminToken}}
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "name": "Submariner",
+      "slug": "submariner",
+      "brandId": "brand-uuid-here"
+    }
+order: 1000

@@ -1,0 +1,42 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/wishlist/items/:itemId"
+  method: DELETE
+  headers:
+    Authorization: Bearer {{token}}
+  pathVariables:
+    itemId: "1"
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    access-control-allow-origin: "*"
+    cross-origin-opener-policy: same-origin
+    cross-origin-resource-policy: same-origin
+    origin-agent-cluster: ?1
+    referrer-policy: no-referrer
+    strict-transport-security: max-age=31536000; includeSubDomains
+    x-content-type-options: nosniff
+    x-dns-prefetch-control: off
+    x-download-options: noopen
+    x-frame-options: SAMEORIGIN
+    x-permitted-cross-domain-policies: none
+    x-xss-protection: "0"
+    ratelimit-policy: 100;w=900
+    ratelimit-limit: "100"
+    ratelimit-remaining: "81"
+    ratelimit-reset: "140"
+    content-type: application/json; charset=utf-8
+    content-length: "55"
+    etag: W/"37-uKcGRxLXyNtM7iAD7s+clZsh9tw"
+    date: Tue, 04 Aug 2026 10:34:58 GMT
+    connection: keep-alive
+    keep-alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "success": true,
+        "message": "Item removed from wishlist"
+      }
+order: 1785839701314

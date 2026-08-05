@@ -1,0 +1,17 @@
+$kind: http-request
+url: "{{baseUrl}}/admin/catalog/variants"
+method: POST
+headers:
+  Authorization: Bearer {{adminToken}}
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "productId": "product-uuid-here",
+      "sku": "SUB-41-BLK",
+      "price": 1250000,
+      "color": "Black",
+      "strapMaterial": "Oystersteel"
+    }
+order: 1000

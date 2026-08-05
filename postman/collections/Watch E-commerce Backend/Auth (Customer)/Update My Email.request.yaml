@@ -1,0 +1,15 @@
+$kind: http-request
+url: "{{baseUrl}}/auth/me/email"
+method: PUT
+headers:
+  Authorization: Bearer {{token}}
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "newEmail": "ali.new@example.com",
+      "password": "Password123!"
+    }
+examples: .resources/Update My Email.resources/examples
+order: 7000

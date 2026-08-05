@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{baseUrl}}/admin/orders/returns/:id/approve"
+method: PUT
+headers:
+  Authorization: Bearer {{adminToken}}
+pathVariables:
+  id: ""
+order: 2000

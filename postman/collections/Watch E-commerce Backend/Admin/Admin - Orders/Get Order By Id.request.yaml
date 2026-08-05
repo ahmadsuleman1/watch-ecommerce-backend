@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{baseUrl}}/admin/orders/:id"
+method: GET
+headers:
+  Authorization: Bearer {{adminToken}}
+pathVariables:
+  id: ""
+order: 3000

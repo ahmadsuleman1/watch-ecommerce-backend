@@ -1,0 +1,15 @@
+$kind: http-request
+url: "{{baseUrl}}/admin/policies/:type"
+method: PUT
+headers:
+  Authorization: Bearer {{adminToken}}
+  Content-Type: application/json
+pathVariables:
+  type: ""
+body:
+  type: json
+  content: |-
+    {
+      "content": "Updated policy content goes here."
+    }
+order: 2000

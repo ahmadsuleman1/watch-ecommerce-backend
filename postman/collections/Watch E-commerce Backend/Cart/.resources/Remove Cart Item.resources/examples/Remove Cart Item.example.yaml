@@ -1,0 +1,42 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/cart/items/:itemId"
+  method: DELETE
+  headers:
+    Authorization: Bearer {{token}}
+  pathVariables:
+    itemId: "1"
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    access-control-allow-origin: "*"
+    cross-origin-opener-policy: same-origin
+    cross-origin-resource-policy: same-origin
+    origin-agent-cluster: ?1
+    referrer-policy: no-referrer
+    strict-transport-security: max-age=31536000; includeSubDomains
+    x-content-type-options: nosniff
+    x-dns-prefetch-control: off
+    x-download-options: noopen
+    x-frame-options: SAMEORIGIN
+    x-permitted-cross-domain-policies: none
+    x-xss-protection: "0"
+    ratelimit-policy: 100;w=900
+    ratelimit-limit: "100"
+    ratelimit-remaining: "94"
+    ratelimit-reset: "471"
+    content-type: application/json; charset=utf-8
+    content-length: "51"
+    etag: W/"33-59h1q0aKVj6x4DcBTgYWSwaFivs"
+    date: Tue, 04 Aug 2026 07:29:44 GMT
+    connection: keep-alive
+    keep-alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "success": true,
+        "message": "Item removed from cart"
+      }
+order: 1785828602970

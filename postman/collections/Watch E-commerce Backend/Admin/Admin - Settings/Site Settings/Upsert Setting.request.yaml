@@ -1,0 +1,15 @@
+$kind: http-request
+url: "{{baseUrl}}/admin/settings/:key"
+method: PUT
+headers:
+  Authorization: Bearer {{adminToken}}
+  Content-Type: application/json
+pathVariables:
+  key: ""
+body:
+  type: json
+  content: |-
+    {
+      "value": "some-setting-value"
+    }
+order: 3000

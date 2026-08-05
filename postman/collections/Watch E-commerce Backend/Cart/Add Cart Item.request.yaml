@@ -1,0 +1,15 @@
+$kind: http-request
+url: "{{baseUrl}}/cart/items"
+method: POST
+headers:
+  Authorization: Bearer {{token}}
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "variantId": "variant-uuid-here",
+      "quantity": 1
+    }
+examples: .resources/Add Cart Item.resources/examples
+order: 2000

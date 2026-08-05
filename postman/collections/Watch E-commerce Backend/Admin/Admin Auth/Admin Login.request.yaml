@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{baseUrl}}/admin/login"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "email": "admin@watchstore.com",
+      "password": "AdminPass123!"
+    }
+order: 1000

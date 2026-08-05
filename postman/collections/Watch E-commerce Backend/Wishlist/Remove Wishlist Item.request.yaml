@@ -1,0 +1,9 @@
+$kind: http-request
+url: "{{baseUrl}}/wishlist/items/:itemId"
+method: DELETE
+headers:
+  Authorization: Bearer {{token}}
+pathVariables:
+  itemId: ""
+examples: .resources/Remove Wishlist Item.resources/examples
+order: 3000

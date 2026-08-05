@@ -1,0 +1,21 @@
+$kind: http-request
+url: "{{baseUrl}}/orders/checkout"
+method: POST
+headers:
+  Authorization: Bearer {{token}}
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "addressId": "address-uuid-here",
+      "paymentMethod": "COD",
+      "items": [
+        {
+          "variantId": "variant-uuid-here",
+          "quantity": 1
+        }
+      ]
+    }
+examples: .resources/Checkout.resources/examples
+order: 1000

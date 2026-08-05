@@ -1,0 +1,22 @@
+$kind: http-request
+url: "{{baseUrl}}/admin/delivery-fee"
+method: PUT
+headers:
+  Authorization: Bearer {{adminToken}}
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "rules": [
+        {
+          "city": "Lahore",
+          "fee": 200
+        },
+        {
+          "city": "Karachi",
+          "fee": 350
+        }
+      ]
+    }
+order: 2000

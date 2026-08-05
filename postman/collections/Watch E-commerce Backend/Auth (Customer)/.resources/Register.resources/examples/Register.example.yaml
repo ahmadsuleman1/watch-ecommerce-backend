@@ -1,0 +1,59 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/auth/register"
+  method: POST
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "firstName": "Ali",
+        "lastName": "Raza",
+        "email": "ali@example.com",
+        "password": "Password123!",
+        "phone": "03001234567"
+      }
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    access-control-allow-origin: "*"
+    cross-origin-opener-policy: same-origin
+    cross-origin-resource-policy: same-origin
+    origin-agent-cluster: ?1
+    referrer-policy: no-referrer
+    strict-transport-security: max-age=31536000; includeSubDomains
+    x-content-type-options: nosniff
+    x-dns-prefetch-control: off
+    x-download-options: noopen
+    x-frame-options: SAMEORIGIN
+    x-permitted-cross-domain-policies: none
+    x-xss-protection: "0"
+    ratelimit-policy: 10;w=900
+    ratelimit-limit: "10"
+    ratelimit-remaining: "7"
+    ratelimit-reset: "781"
+    content-type: application/json; charset=utf-8
+    content-length: "322"
+    etag: W/"142-HKzFJhVCk6Iwuv9fnks/8bOg2PQ"
+    date: Tue, 04 Aug 2026 03:53:06 GMT
+    connection: keep-alive
+    keep-alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "success": true,
+        "message": "Registered successfully",
+        "data": {
+          "user": {
+            "id": 1,
+            "firstName": "Ali",
+            "lastName": "Raza",
+            "email": "ali@example.com"
+          },
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiOiJhbGlAZXhhbXBsZS5jb20iLCJpYXQiOjE3ODU4MTU1ODYsImV4cCI6MTc4NTkwMTk4Nn0.vWIgtZw39X3SP1m5_vu1ffJQAn2rfoXitGXNtjP-lh4"
+        }
+      }
+order: 1785815600882

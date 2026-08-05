@@ -1,0 +1,7 @@
+$kind: http-request
+url: "{{baseUrl}}/products/:slug"
+method: GET
+pathVariables:
+  slug: ""
+examples: .resources/Get Product By Slug.resources/examples
+order: 2000

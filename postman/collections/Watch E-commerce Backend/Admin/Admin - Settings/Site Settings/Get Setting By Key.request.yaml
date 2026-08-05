@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{baseUrl}}/admin/settings/:key"
+method: GET
+headers:
+  Authorization: Bearer {{adminToken}}
+pathVariables:
+  key: ""
+order: 2000

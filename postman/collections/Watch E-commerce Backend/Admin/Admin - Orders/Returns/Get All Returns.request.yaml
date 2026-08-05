@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{baseUrl}}/admin/orders/returns/all"
+method: GET
+headers:
+  Authorization: Bearer {{adminToken}}
+order: 1000

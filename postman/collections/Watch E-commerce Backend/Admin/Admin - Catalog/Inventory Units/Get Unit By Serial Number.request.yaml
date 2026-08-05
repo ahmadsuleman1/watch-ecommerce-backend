@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{baseUrl}}/admin/catalog/inventory-units/serial/:serialNumber"
+method: GET
+headers:
+  Authorization: Bearer {{adminToken}}
+pathVariables:
+  serialNumber: ""
+order: 2000

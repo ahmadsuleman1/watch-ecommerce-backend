@@ -1,0 +1,15 @@
+$kind: http-request
+url: "{{baseUrl}}/admin/catalog/variants/:id"
+method: PUT
+headers:
+  Authorization: Bearer {{adminToken}}
+  Content-Type: application/json
+pathVariables:
+  id: ""
+body:
+  type: json
+  content: |-
+    {
+      "price": 1275000
+    }
+order: 4000

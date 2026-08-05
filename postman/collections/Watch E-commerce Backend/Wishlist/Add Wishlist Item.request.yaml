@@ -1,0 +1,14 @@
+$kind: http-request
+url: "{{baseUrl}}/wishlist/items"
+method: POST
+headers:
+  Authorization: Bearer {{token}}
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "variantId": "variant-uuid-here"
+    }
+examples: .resources/Add Wishlist Item.resources/examples
+order: 2000

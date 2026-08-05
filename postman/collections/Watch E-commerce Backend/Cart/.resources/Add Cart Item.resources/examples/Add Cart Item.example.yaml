@@ -1,0 +1,55 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/cart/items?="
+  method: POST
+  headers:
+    Authorization: Bearer {{token}}
+    Content-Type: application/json
+  queryParams:
+    "": ""
+  body:
+    type: json
+    content: |-
+      {
+        "variantId": 1,
+        "quantity": 1
+      }
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    access-control-allow-origin: "*"
+    cross-origin-opener-policy: same-origin
+    cross-origin-resource-policy: same-origin
+    origin-agent-cluster: ?1
+    referrer-policy: no-referrer
+    strict-transport-security: max-age=31536000; includeSubDomains
+    x-content-type-options: nosniff
+    x-dns-prefetch-control: off
+    x-download-options: noopen
+    x-frame-options: SAMEORIGIN
+    x-permitted-cross-domain-policies: none
+    x-xss-protection: "0"
+    ratelimit-policy: 100;w=900
+    ratelimit-limit: "100"
+    ratelimit-remaining: "99"
+    ratelimit-reset: "900"
+    content-type: application/json; charset=utf-8
+    content-length: "70"
+    etag: W/"46-JCiH0v70RJ3IJag01gmA2wThZRw"
+    date: Tue, 04 Aug 2026 07:22:35 GMT
+    connection: keep-alive
+    keep-alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "success": true,
+        "data": {
+          "id": 1,
+          "cartId": 1,
+          "variantId": 1,
+          "quantity": 1
+        }
+      }
+order: 1785828160105

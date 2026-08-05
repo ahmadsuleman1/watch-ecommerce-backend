@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{baseUrl}}/admin/cron/:id/toggle"
+method: PATCH
+headers:
+  Authorization: Bearer {{adminToken}}
+pathVariables:
+  id: ""
+order: 4000

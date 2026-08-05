@@ -1,0 +1,15 @@
+$kind: http-request
+url: "{{baseUrl}}/admin/account"
+method: PUT
+headers:
+  Authorization: Bearer {{adminToken}}
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "email": "admin.new@watchstore.com",
+      "currentPassword": "AdminPass123!",
+      "newPassword": "NewAdminPass123!"
+    }
+order: 7000

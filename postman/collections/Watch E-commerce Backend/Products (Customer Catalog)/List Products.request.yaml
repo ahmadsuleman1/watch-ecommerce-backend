@@ -1,0 +1,25 @@
+$kind: http-request
+url: "{{baseUrl}}/products?page=1&limit=12"
+method: GET
+queryParams:
+  - key: page
+    value: "1"
+  - key: limit
+    value: "12"
+  - key: brand
+    value: ""
+    disabled: true
+  - key: collection
+    value: ""
+    disabled: true
+  - key: minPrice
+    value: ""
+    disabled: true
+  - key: maxPrice
+    value: ""
+    disabled: true
+  - key: sort
+    value: ""
+    disabled: true
+examples: .resources/List Products.resources/examples
+order: 1000

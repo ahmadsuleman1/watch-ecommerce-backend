@@ -1,0 +1,15 @@
+$kind: http-request
+url: "{{baseUrl}}/admin/orders/returns/:id/reject"
+method: PUT
+headers:
+  Authorization: Bearer {{adminToken}}
+  Content-Type: application/json
+pathVariables:
+  id: ""
+body:
+  type: json
+  content: |-
+    {
+      "reason": "Item not eligible for return"
+    }
+order: 3000

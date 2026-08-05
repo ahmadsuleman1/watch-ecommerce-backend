@@ -1,0 +1,15 @@
+$kind: http-request
+url: "{{baseUrl}}/admin/orders/:id/status"
+method: PUT
+headers:
+  Authorization: Bearer {{adminToken}}
+  Content-Type: application/json
+pathVariables:
+  id: ""
+body:
+  type: json
+  content: |-
+    {
+      "status": "shipped"
+    }
+order: 4000

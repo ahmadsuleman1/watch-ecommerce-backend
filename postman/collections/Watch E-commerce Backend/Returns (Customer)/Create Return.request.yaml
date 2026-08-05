@@ -1,0 +1,21 @@
+$kind: http-request
+url: "{{baseUrl}}/returns"
+method: POST
+headers:
+  Authorization: Bearer {{token}}
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "orderId": "order-uuid-here",
+      "reason": "Item damaged on arrival",
+      "items": [
+        {
+          "variantId": "variant-uuid-here",
+          "quantity": 1
+        }
+      ]
+    }
+examples: .resources/Create Return.resources/examples
+order: 1000

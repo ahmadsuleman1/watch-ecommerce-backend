@@ -1,0 +1,7 @@
+$kind: http-request
+url: "{{baseUrl}}/addresses"
+method: GET
+headers:
+  Authorization: Bearer {{token}}
+examples: .resources/Get Addresses.resources/examples
+order: 1000

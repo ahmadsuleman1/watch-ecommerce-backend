@@ -1,0 +1,72 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/orders/checkout"
+  method: POST
+  headers:
+    Authorization: Bearer {{token}}
+    Content-Type: application/json
+  body:
+    type: json
+    content: |+
+      {
+        "addressId": 1,
+        "paymentMethod": "easypaisa",
+        "items": [
+          {
+            "variantId": 1,
+            "quantity": 1
+          }
+        ]
+      }
+
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    access-control-allow-origin: "*"
+    cross-origin-opener-policy: same-origin
+    cross-origin-resource-policy: same-origin
+    origin-agent-cluster: ?1
+    referrer-policy: no-referrer
+    strict-transport-security: max-age=31536000; includeSubDomains
+    x-content-type-options: nosniff
+    x-dns-prefetch-control: off
+    x-download-options: noopen
+    x-frame-options: SAMEORIGIN
+    x-permitted-cross-domain-policies: none
+    x-xss-protection: "0"
+    ratelimit-policy: 100;w=900
+    ratelimit-limit: "100"
+    ratelimit-remaining: "89"
+    ratelimit-reset: "471"
+    content-type: application/json; charset=utf-8
+    content-length: "420"
+    etag: W/"1a4-/ZNfOzQfYlt7rPKNawpA0o70ktg"
+    date: Tue, 04 Aug 2026 10:29:29 GMT
+    connection: keep-alive
+    keep-alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "success": true,
+        "message": "Order placed successfully",
+        "data": {
+          "order": {
+            "id": 1,
+            "userId": 1,
+            "orderNumber": "ORD-20260804-BRXVJ",
+            "status": "pending",
+            "totalAmount": "1000.00",
+            "shippingAddressId": 1,
+            "shippingFullName": "Ali Raza",
+            "shippingPhone": "03001234567",
+            "shippingStreet": "House 12, Street 5, DHA Phase 6",
+            "shippingCity": "Lahore",
+            "shippingCountry": "Pakistan",
+            "shippingPostalCode": null,
+            "createdAt": "2026-08-04T10:29:28.468Z"
+          }
+        }
+      }
+order: 1785839373773

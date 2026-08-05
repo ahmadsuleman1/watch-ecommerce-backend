@@ -1,0 +1,15 @@
+$kind: http-request
+description: Public endpoint — called by payment gateway, no customer JWT.
+url: "{{baseUrl}}/payments/webhook"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "paymentId": "payment-uuid-here",
+      "status": "success",
+      "transactionId": "txn-123456"
+    }
+order: 2000
