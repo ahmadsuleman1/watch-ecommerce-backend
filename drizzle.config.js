@@ -11,3 +11,4 @@ export default defineConfig({
   verbose: true,
   strict: true,
 });
+// update drizzle.config.js
